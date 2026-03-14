@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMAAM GAMING95 - MCPE Addons</title>
+    <style>
+        :root { --green: #53a344; --dark: #121212; --card: #1e1e1e; }
+        body { font-family: 'Segoe UI', sans-serif; background: var(--dark); color: white; margin: 0; }
+        header { background: #000; padding: 15px; text-align: center; border-bottom: 3px solid var(--green); position: sticky; top: 0; z-index: 1000; }
+        .logo { font-size: 22px; font-weight: bold; color: var(--green); margin-bottom: 10px; }
+        .search-bar { width: 90%; padding: 10px; border-radius: 5px; border: none; background: #252525; color: white; outline: none; }
+        .container { padding: 15px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+        .card { background: var(--card); border-radius: 8px; overflow: hidden; border-bottom: 3px solid #333; }
+        .card img { width: 100%; height: 110px; object-fit: cover; }
+        .info { padding: 8px; }
+        .title { font-size: 13px; font-weight: bold; height: 34px; overflow: hidden; margin-bottom: 8px; }
+        .btn { background: var(--green); color: white; text-decoration: none; display: block; text-align: center; padding: 7px; border-radius: 4px; font-size: 12px; font-weight: bold; }
+    </style>
+</head>
+<body>
+<header>
+    <div class="logo">EMAAM GAMING95</div>
+    <input type="text" class="search-bar" id="search" onkeyup="search()" placeholder="Search addons...">
+</header>
+<div class="container">
+    <div class="grid" id="addonGrid">
+        <div class="card">
+            <img src="https://mcpedl.com/wp-content/uploads/2023/04/super-heroes-addon_1.png">
+            <div class="info">
+                <div class="title">Super Hero Addon</div>
+                <a href="তোমার_লিঙ্ক_এখানে" class="btn">IMPORT TO MCPE</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://mcpedl.com/wp-content/uploads/2022/10/realistic-furniture-v2_1.png">
+            <div class="info">
+                <div class="title">Furniture Mod</div>
+                <a href="তোমার_লিঙ্ক_এখানে" class="btn">IMPORT TO MCPE</a>
+            </div>
+        </div>
+    </div>
+</div>
+<script>
+    function search() {
+        let filter = document.getElementById('search').value.toLowerCase();
+        let cards = document.getElementsByClassName('card');
+        for (let card of cards) {
+            let title = card.querySelector('.title').innerText.toLowerCase();
+            card.style.display = title.includes(filter) ? "" : "none";
+        }
+    }
+</script>
+</body>
+</html>
